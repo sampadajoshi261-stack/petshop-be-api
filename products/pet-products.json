@@ -1,0 +1,73 @@
+[
+  { "id": 1, "name": "Dog Dry Food Pack", "category": "Food", "brand": "Pedigree", "price": 899, "rating": 4.5, "quantity": 120, "image": "https://m.media-amazon.com/images/I/81BKnZR+FXL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 2, "name": "Cat Dry Food Pack", "category": "Food", "brand": "Whiskas", "price": 799, "rating": 4.6, "quantity": 110, "image": "https://m.media-amazon.com/images/I/81zBsDoG47L._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 3, "name": "Bird Seed Mix", "category": "Food", "brand": "HariBird", "price": 299, "rating": 4.3, "quantity": 150, "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/3aebf943-873d-463a-be7c-fccd473c8dc3.__CR0,0,600,600_PT0_SX300_V1___.jpg" },
+  { "id": 4, "name": "Fish Flakes Food", "category": "Food", "brand": "Tetra", "price": 199, "rating": 4.4, "quantity": 200, "image": "https://m.media-amazon.com/images/I/71WO2gwwXSL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 5, "name": "Rabbit Pellet Food", "category": "Food", "brand": "Oxbow", "price": 599, "rating": 4.7, "quantity": 90, "image": "https://m.media-amazon.com/images/I/91LvAIYsITL._AC_UF350,350_QL80_.jpg" },
+  { "id": 6, "name": "Hamster Food Mix", "category": "Food", "brand": "Vitakraft", "price": 249, "rating": 4.2, "quantity": 140, "image": "https://m.media-amazon.com/images/I/81xB+TxNzwL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 7, "name": "Parrot Nutrition Feed", "category": "Food", "brand": "ZuPreem", "price": 699, "rating": 4.6, "quantity": 100, "image": "https://zupreem.com/wp-content/uploads/2025/06/zupreem-bird-food-10.png" },
+  { "id": 8, "name": "Guinea Pig Food", "category": "Food", "brand": "Supreme Petfoods", "price": 549, "rating": 4.5, "quantity": 95, "image": "https://supremepetfoods.com/wp-content/uploads/2024/07/Supreme_Botanicals_Guinea_Pig_Pack_Visual-1024x1500.jpg.webp" },
+  { "id": 9, "name": "Turtle Food Sticks", "category": "Food", "brand": "ZooMed", "price": 399, "rating": 4.4, "quantity": 130, "image": "https://eb2fe470.delivery.rocketcdn.me/wp-content/uploads/ZM-51B-Aquatic-Turtle-Fd.jpg" },
+  { "id": 10, "name": "Aquarium Fish Food", "category": "Food", "brand": "Tetra", "price": 179, "rating": 4.5, "quantity": 180, "image": "https://m.media-amazon.com/images/I/61TwA95DjqL._AC_UF1000,1000_QL80_.jpg" },
+
+  { "id": 11, "name": "Dog Chew Bone", "category": "Toy", "brand": "M-PETS", "price": 149, "rating": 4.3, "quantity": 160, "image": "https://cdn.petdirect.co.nz/cache/640w/a1/14/11c3f01ec74775701fdd24255bbe.jpg" },
+  { "id": 12, "name": "Cat Scratching Post", "category": "Toy", "brand": "PawCare", "price": 1299, "rating": 4.6, "quantity": 40, "image": "https://m.media-amazon.com/images/I/71qvuKV+DwL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 13, "name": "Bird Cage Swing Toy", "category": "Toy", "brand": "Generic", "price": 199, "rating": 4.2, "quantity": 120, "image": "https://image-cdn.ubuy.com/39-inch-roof-top-bird-cage-large-flight/400_400_100/6819c69b6690c8b0e205a871.jpg" },
+  { "id": 14, "name": "Fish Tank Decoration Set", "category": "Accessory", "brand": "AquaWorld", "price": 499, "rating": 4.4, "quantity": 80, "image": "https://5.imimg.com/data5/ECOM/Default/2023/8/333889538/UI/TH/ZC/12142841/51vmbqhxmbl-500x500.jpg" },
+  { "id": 15, "name": "Rabbit Tunnel Toy", "category": "Toy", "brand": "Oxbow", "price": 899, "rating": 4.5, "quantity": 60, "image": "https://m.media-amazon.com/images/I/81Xc4NK-PHL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 16, "name": "Hamster Running Wheel", "category": "Toy", "brand": "Kaytee", "price": 699, "rating": 4.6, "quantity": 70, "image": "https://m.media-amazon.com/images/I/8177qAgd-5S.jpg" },
+  { "id": 17, "name": "Parrot Mirror Toy", "category": "Toy", "brand": "ZuPreem", "price": 299, "rating": 4.3, "quantity": 110, "image": "https://m.media-amazon.com/images/I/61r0kv+6HrL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 18, "name": "Guinea Pig Chew Toy", "category": "Toy", "brand": "Vitakraft", "price": 199, "rating": 4.2, "quantity": 130, "image": "https://i.ebayimg.com/images/g/5V4AAOSw~5llsb4i/s-l400.jpg" },
+  { "id": 19, "name": "Turtle Floating Platform", "category": "Accessory", "brand": "ZooMed", "price": 799, "rating": 4.5, "quantity": 75, "image": "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13" },
+  { "id": 20, "name": "Aquarium Air Pump", "category": "Accessory", "brand": "Tetra", "price": 999, "rating": 4.6, "quantity": 50, "image": "https://m.media-amazon.com/images/I/71bZy2zSyEL._AC_UF350,350_QL80_.jpg" },
+
+  { "id": 21, "name": "Dog Shampoo Anti-Tick", "category": "Grooming", "brand": "Himalaya", "price": 249, "rating": 4.4, "quantity": 140, "image": "https://m.media-amazon.com/images/I/61Xw4uasOrL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 22, "name": "Cat Grooming Brush", "category": "Grooming", "brand": "Furminator", "price": 799, "rating": 4.7, "quantity": 60, "image": "https://cdn.petsathome.com/public/images/products/3000_P70016.jpg" },
+
+  { "id": 23, "name": "Bird Cage Cleaner Spray", "category": "Grooming", "brand": "Generic", "price": 199, "rating": 4.1, "quantity": 150, "image": "https://m.media-amazon.com/images/I/51VG2Z1WNNL.jpg" },
+
+  { "id": 24, "name": "Fish Tank Water Conditioner", "category": "Grooming", "brand": "API", "price": 349, "rating": 4.6, "quantity": 120, "image": "https://m.media-amazon.com/images/I/81umIMCScmL.jpg" },
+
+  { "id": 25, "name": "Rabbit Fur Brush", "category": "Grooming", "brand": "PawCare", "price": 299, "rating": 4.3, "quantity": 90, "image": "https://m.media-amazon.com/images/I/81nPexgdUOL._AC_UF1000,1000_QL80_.jpg" },
+
+  { "id": 26, "name": "Hamster Cage Cleaner", "category": "Grooming", "brand": "Generic", "price": 179, "rating": 4.2, "quantity": 160, "image": "https://image.chewy.com/catalog/general/images/natures-miracle-small-animal-cage-cleaner-spray-24oz-bottle/img-47888._AC_SS348_V1_.jpg" },
+  { "id": 27, "name": "Parrot Feather Care Spray", "category": "Grooming", "brand": "ZuPreem", "price": 399, "rating": 4.4, "quantity": 85, "image": "https://m.media-amazon.com/images/I/61y3De5pF6L._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 28, "name": "Guinea Pig Nail Cutter", "category": "Grooming", "brand": "Vitakraft", "price": 249, "rating": 4.3, "quantity": 100, "image": "https://m.media-amazon.com/images/I/61tGHPjfPgL.jpg" },
+  { "id": 29, "name": "Turtle Shell Cleaner", "category": "Grooming", "brand": "ZooMed", "price": 299, "rating": 4.5, "quantity": 95, "image": "https://m.media-amazon.com/images/I/71aOKhtSQiL._AC_UF350,350_QL80_.jpg" },
+  { "id": 30, "name": "Aquarium Gravel Cleaner", "category": "Grooming", "brand": "Tetra", "price": 599, "rating": 4.6, "quantity": 70, "image": "https://m.media-amazon.com/images/I/512+0giOAqL._AC_UF1000,1000_QL80_.jpg" },
+
+  { "id": 31, "name": "Dog Collar Adjustable", "category": "Accessory", "brand": "PetSafe", "price": 399, "rating": 4.4, "quantity": 140, "image": "https://m.media-amazon.com/images/I/71H3AD-QP3L._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 32, "name": "Cat Collar with Bell", "category": "Accessory", "brand": "PetSafe", "price": 199, "rating": 4.3, "quantity": 150, "image": "https://m.media-amazon.com/images/I/518GgZx7VaL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 33, "name": "Bird Cage Large", "category": "Housing", "brand": "Generic", "price": 2499, "rating": 4.5, "quantity": 30, "image": "https://m.media-amazon.com/images/I/51ryRlhLh5L._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 34, "name": "Fish Aquarium Tank 20L", "category": "Housing", "brand": "AquaWorld", "price": 1899, "rating": 4.6, "quantity": 40, "image": "https://m.media-amazon.com/images/I/91rTK7KrwXL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 35, "name": "Rabbit Cage Wooden", "category": "Housing", "brand": "PawCare", "price": 2199, "rating": 4.7, "quantity": 35, "image": "https://m.media-amazon.com/images/I/81oHsGJFv9L.jpg" },
+  { "id": 36, "name": "Hamster Cage Plastic", "category": "Housing", "brand": "Kaytee", "price": 999, "rating": 4.4, "quantity": 55, "image": "https://www.kaytee.com/-/media/Project/OneWeb/Kaytee/US/all-products/small-animal/kaytee-2-story-my-first-home-hamster/045125600292_MFH_Hamster_2Story_pd_Anglejpg.jpg" },
+
+  { "id": 37, "name": "Parrot Travel Cage", "category": "Housing", "brand": "ZuPreem", "price": 1499, "rating": 4.5, "quantity": 45, "image": "https://m.media-amazon.com/images/I/71pbIsrfnhL._AC_UF1000,1000_QL80_.jpg" },
+
+  { "id": 38, "name": "Guinea Pig House", "category": "Housing", "brand": "Vitakraft", "price": 1299, "rating": 4.6, "quantity": 50, "image": "https://i.etsystatic.com/32357247/r/il/1a5997/3443612661/il_570xN.3443612661_186d.jpg" },
+  { "id": 39, "name": "Turtle Aquarium Tank", "category": "Housing", "brand": "ZooMed", "price": 1999, "rating": 4.7, "quantity": 38, "image": "https://m.media-amazon.com/images/I/71NfuZ3n1PL.jpg" },
+  { "id": 40, "name": "Pet Carrier Bag", "category": "Accessory", "brand": "PetSafe", "price": 899, "rating": 4.5, "quantity": 80, "image": "https://m.media-amazon.com/images/I/81uh0YtDj9L.jpg" },
+
+  { "id": 41, "name": "Dog Training Leash", "category": "Accessory", "brand": "PetSafe", "price": 349, "rating": 4.4, "quantity": 150, "image": "https://t3.ftcdn.net/jpg/00/57/47/20/360_F_57472000_sp1eimbZ21FfUwQoBsw1HpjvDAjfryZZ.jpg" },
+  { "id": 42, "name": "Cat Litter Box", "category": "Accessory", "brand": "PawCare", "price": 799, "rating": 4.6, "quantity": 90, "image": "https://m.media-amazon.com/images/I/71kPDz1GgiL.jpg" },
+  { "id": 43, "name": "Bird Perch Stand", "category": "Accessory", "brand": "Generic", "price": 499, "rating": 4.3, "quantity": 110, "image": "https://m.media-amazon.com/images/I/81RiJhFtzDS._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 44, "name": "Fish Net Catcher", "category": "Accessory", "brand": "Tetra", "price": 149, "rating": 4.2, "quantity": 160, "image": "https://m.media-amazon.com/images/I/31z4L6T3ALL._AC_SR290,290_.jpg" },
+  { "id": 45, "name": "Rabbit Harness Set", "category": "Accessory", "brand": "Oxbow", "price": 599, "rating": 4.5, "quantity": 70, "image": "https://m.media-amazon.com/images/I/8117h3BbdjL.jpg" },
+  { "id": 46, "name": "Hamster Bedding Kit", "category": "Accessory", "brand": "Kaytee", "price": 399, "rating": 4.4, "quantity": 130, "image": "https://m.media-amazon.com/images/I/91x-6zp4UyL.jpg" },
+  { "id": 47, "name": "Parrot Food Bowl", "category": "Accessory", "brand": "ZuPreem", "price": 299, "rating": 4.3, "quantity": 120, "image": "https://m.media-amazon.com/images/I/71rckbpBQnL._AC_UF350,350_QL80_.jpg" },
+  { "id": 48, "name": "Guinea Pig Water Bottle", "category": "Accessory", "brand": "Vitakraft", "price": 199, "rating": 4.5, "quantity": 140, "image": "https://m.media-amazon.com/images/I/712tRjDa2qS.jpg" },
+  { "id": 49, "name": "Turtle Heat Lamp", "category": "Accessory", "brand": "ZooMed", "price": 999, "rating": 4.6, "quantity": 60, "image": "https://www.tortoisetown.com/wp-content/uploads/2016/09/zoomedminideepdome.jpg" },
+  { "id": 50, "name": "Aquarium Filter System", "category": "Accessory", "brand": "Tetra", "price": 1499, "rating": 4.7, "quantity": 55, "image": "https://m.media-amazon.com/images/I/81g1VKwt4dL.jpg" },
+
+  { "id": 51, "name": "Dog Dental Chew Sticks", "category": "Healthcare", "brand": "Pedigree", "price": 199, "rating": 4.4, "quantity": 170, "image": "https://m.media-amazon.com/images/I/81PeIL1ljpL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 52, "name": "Cat Wet Food Pouch", "category": "Food", "brand": "Whiskas", "price": 59, "rating": 4.5, "quantity": 200, "image": "https://m.media-amazon.com/images/I/51G5BlDdYXL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 53, "name": "Bird Vitamin", "category": "Healthcare", "brand": "HariBird", "price": 249, "rating": 4.3, "quantity": 110, "image": "https://m.media-amazon.com/images/I/81Hqp9+DlpL._AC_UF350,350_QL50_.jpg" },
+  { "id": 54, "name": "Fish Vitamin Supplement", "category": "Healthcare", "brand": "Tetra", "price": 299, "rating": 4.5, "quantity": 130, "image": "https://m.media-amazon.com/images/I/81x9T0vUtEL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 55, "name": "Rabbit Calcium Block", "category": "Healthcare", "brand": "Oxbow", "price": 199, "rating": 4.4, "quantity": 120, "image": "https://m.media-amazon.com/images/I/81ohQeFdtnL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 56, "name": "Hamster Treat Biscuits", "category": "Food", "brand": "Vitakraft", "price": 149, "rating": 4.3, "quantity": 150, "image": "https://m.media-amazon.com/images/I/81qyS7n5JPL._AC_UF1000,1000_QL80_.jpg" },
+  { "id": 57, "name": "Parrot Mineral Block", "category": "Healthcare", "brand": "ZuPreem", "price": 299, "rating": 4.5, "quantity": 100, "image": "https://www.puprise.com/wp-content/uploads/2018/08/ZuPreem-Natural-with-Vitamins-Minerals-Amino-Acids-Parrot-Conure-Bird-Food.jpg" },
+  { "id": 58, "name": "Guinea Pig Vitamin C Tablets", "category": "Healthcare", "brand": "Supreme Petfoods", "price": 349, "rating": 4.6, "quantity": 90, "image": "https://supremepetfoods.com/wp-content/uploads/2024/07/Vitamin-C-Care-F-600px-697px.png.webp" },
+  { "id": 59, "name": "Turtle Calcium Supplement", "category": "Healthcare", "brand": "ZooMed", "price": 399, "rating": 4.5, "quantity": 85, "image": "https://m.media-amazon.com/images/I/91tkgVDtD6L.jpg" },
+  { "id": 60, "name": "Aquarium Algae Cleaner Fish Food", "category": "Food", "brand": "Tetra", "price": 249, "rating": 4.4, "quantity": 140, "image": "https://www.aquaristikshop.com/pictures_xxl/114933.jpg" }
+]

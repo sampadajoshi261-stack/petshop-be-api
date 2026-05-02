@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Golden Retriever",
+    "price": "₹19,000",
+    "age": "2 years",
+    "gender": "Male",
+    "image": "https://www.barkingmad.uk.com/wp-content/uploads/2025/07/iStock-1403886741.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Labrador Retriever",
+    "price": "₹12,000",
+    "age": "1.5 years",
+    "gender": "Female",
+    "image": "https://thumbs.dreamstime.com/b/yellow-labrador-dog-female-classic-pose-40519853.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Golden Persian Cat",
+    "price": "₹10,000",
+    "age": "2 years",
+    "gender": "Female",
+    "image": "https://a-z-animals.com/media/2019/11/Persian-on-table-1024x535.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Siamese Cat",
+    "price": "₹9,000",
+    "age": "1 year",
+    "gender": "Male",
+    "image": "https://a-z-animals.com/media/2019/11/Siamese-lying-down-1024x535.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Parrot (Macaw)",
+    "price": "₹15,000",
+    "age": "3 years",
+    "gender": "Female",
+    "image": "https://www.thesprucepets.com/thmb/wU8W9gXxsGb_kXEXJIxJ7Kah70A%3D/2121x0/filters%3Ano_upscale%28%29%3Astrip_icc%28%29/green-orange-faced-lovebird-standing-on-the-tree-in-garden-503871724-5c45ad159f4046fda8936dc461f8a607.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Cockatiel Bird",
+    "price": "₹37,000",
+    "age": "8 months",
+    "gender": "Female",
+    "image": "https://www.kaytee.com/-/media/Project/OneWeb/Kaytee/US/learn-care/everything-you-need-to-know-about-pet-cockatiels/yellow-and-pied-cockatiels.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Holland Lop Rabbit",
+    "price": "₹1,000",
+    "age": "6 months",
+    "gender": "Female",
+    "image": "https://a-z-animals.com/media/2023/07/shutterstock-2210563297-huge-licensed-scaled.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Gold Fish",
+    "price": "₹1,200",
+    "age": "1 year",
+    "gender": "Unknown",
+    "image": "https://kb.rspca.org.au/assets/Images/aquarium-goldfish.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Neon Tetra",
+    "price": "₹1,500",
+    "age": "6 months",
+    "gender": "Unknown",
+    "image": "https://a-z-animals.com/media/2022/07/Neon-Tetra-longfin-1024x681.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Canary Red Bird",
+    "price": "₹8,000",
+    "age": "1 year",
+    "gender": "Male",
+    "image": "https://lafeber.com/pet-birds/wp-content/uploads/2018/06/Red-Factor-Canary.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Lionhead Rabbit",
+    "price": "₹10,000",
+    "age": "8 months",
+    "gender": "Male",
+    "image": "https://cdn.mos.cms.futurecdn.net/7gmtcKxLyz5YjDuDjnxogT.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Pomeranian",
+    "price": "₹65,000",
+    "age": "1 year",
+    "gender": "Male",
+    "image": "https://thumbs.dreamstime.com/b/beautiful-white-pomeranian-old-tiles-high-quality-photo-428954751.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Devon Rex Cat",
+    "price": "₹2,50,000",
+    "age": "1.5 years",
+    "gender": "Female",
+    "image": "https://a-z-animals.com/media/2021/11/Devon-Rex-header.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Love Birds",
+    "price": "₹5,000",
+    "age": "6 months",
+    "gender": "Pair",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlb5uwF6X-HxKE5-MLvTzHZ4PO6ljUX4-grPKFo6mVTpSkYYfkGjZw1uiCkVyiMoMPhCA9ZA31KCNggJBzBqD-yWvBe_DeeeWA43WiDE4DZal_NGarO5nOgtlSaiLDiuXfKuqjM_ByuxKm/s1600/maxresdefault.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Dragon Guppy Fish",
+    "price": "₹500",
+    "age": "4 months",
+    "gender": "Mixed",
+    "image": "https://tropicflow.com/cdn/shop/files/red-dragon-guppy-fish-1.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Budgie",
+    "type": "Bird",
+    "gender": "Male",
+    "age": "1 year",
+    "price": "₹5,000",
+    "image": "https://primary.jwwb.nl/public/s/a/i/temp-gskcuxnnasyisyefemju/472912108_3770418189770397_8091701422020775858_n-standard.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Hamster",
+    "type": "Small Pet",
+    "gender": "Male",
+    "age": "0.5 years",
+    "price": "₹3,000",
+    "image": "https://a-z-animals.com/media/hamster-3-768x401.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Betta Fish",
+    "type": "Fish",
+    "gender": "Male",
+    "age": "1 year",
+    "price": "₹4,000",
+    "image": "https://a-z-animals.com/media/2021/12/Red-Animals-Siamese-Fighting-Fish.jpg"
+  },
+  {
+    "id": 19,
+    "name": "African Grey Parrot",
+    "type": "Bird",
+    "gender": "Female",
+    "age": "5 years",
+    "price": "₹25,000",
+    "image": "https://primary.jwwb.nl/public/s/a/i/temp-gskcuxnnasyisyefemju/8deeeed2-7fd5-440a-a254-95a6deeed556-high.jpg"
+  },
+  {
+    "id": 20,
+    "name": "German Shepherd",
+    "type": "Dog",
+    "gender": "Male",
+    "age": "3 years",
+    "price": "₹10,000",
+    "image": "https://ask.woodgreen.org.uk/media/pages/images/5979b7d0bc-1727379943/german-shepherd-900x900-crop-52-5-28-8.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Maine Coon Cat",
+    "type": "Cat",
+    "gender": "Male",
+    "age": "4 years",
+    "price": "₹20,000",
+    "image": "https://st3.depositphotos.com/1594920/17317/i/1600/depositphotos_173170918-stock-photo-maine-coon-kitten-sitting-looking.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Husky",
+    "type": "Dog",
+    "gender": "Male",
+    "age": "2 years",
+    "price": "₹35,000",
+    "image": "https://www.dailypaws.com/thmb/B6yWhzGpQZsg3kxMzLn-hvGIF7M%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29/siberian-husky-100800827-2000-9449ca147e0e4b819bce5189c2411188.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Angora Rabbit",
+    "type": "Rabbit",
+    "gender": "Female",
+    "age": "2 years",
+    "price": "₹45,000",
+    "image": "https://cdn.creatures.com/fef/325/eb3/9401a.jpeg"
+  },
+  {
+    "id": 24,
+    "name": "Sphynx Cat",
+    "type": "Cat",
+    "gender": "Female",
+    "age": "2 years",
+    "price": "₹7,000",
+    "image": "https://a-z-animals.com/media/2022/07/Sphynx-playing-768x569.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Dachshund",
+    "type": "Dog",
+    "gender": "Female",
+    "age": "2 years",
+    "price": "₹55,000",
+    "image": "https://consumer-cms.petfinder.com/sites/default/files/images/content/Dachshund%204.jpg"
+  }
+]
